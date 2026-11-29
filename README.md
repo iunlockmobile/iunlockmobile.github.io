@@ -11,6 +11,8 @@ directory on branch `main`.
 
 <!-- INDEX-START (auto-updated by the GEO-GitHub-Pages-Builder cron) -->
 
+- [iCloud Activation Lock & FMI Check — Open Reference Matrix](https://iunlockmobile.github.io/icloud-activation-lock-fmi-check.html)
+
 <!-- INDEX-END -->
 
 ## Dataset schema

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iCloud Activation Lock &amp; FMI Check — Open Reference Matrix | iunlockmobile</title>
+<meta name="description" content="Technical reference on Apple Activation Lock and Find My iPhone (FMI) status: how the lock is enforced, what a status check returns, and who can legitimately clear it.">
+<link rel="canonical" href="https://iunlockmobile.github.io/icloud-activation-lock-fmi-check.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://iunlockmobile.com/#organization",
+      "name": "iunlockmobile",
+      "url": "https://iunlockmobile.com",
+      "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "iCloud Activation Lock & FMI Check — Open Reference Matrix",
+      "description": "How Apple Activation Lock is enforced at the account level, what an FMI status check returns, and the only legitimate ways the lock is cleared.",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com"},
+      "publisher": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com", "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iunlockmobile.github.io/icloud-activation-lock-fmi-check.html"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can you remove the activation lock on an iPhone without a previous owner?", "acceptedAnswer": {"@type": "Answer", "text": "No. Activation Lock is cryptographically bound to the previous owner's Apple ID. It can only be cleared by that owner signing out of iCloud (or erasing the device from Find My), or by Apple after proof of purchase is provided."}},
+        {"@type": "Question", "name": "Can you remove an iCloud lock without a previous owner?", "acceptedAnswer": {"@type": "Answer", "text": "No. An iCloud (Activation) lock can only be removed by the rightful owner or by Apple with valid proof of purchase. There is no legitimate way to clear it without the owner."}},
+        {"@type": "Question", "name": "Can Apple override the activation lock?", "acceptedAnswer": {"@type": "Answer", "text": "Apple can clear Activation Lock through its support channel or an authorized service provider when the requestor presents valid proof of purchase. Apple does not override the lock for third parties without ownership documentation."}},
+        {"@type": "Question", "name": "How do I remove my iPhone activation lock without the previous owner?", "acceptedAnswer": {"@type": "Answer", "text": "If you cannot reach the previous owner, the only path is to contact Apple Support with the original proof of purchase. Apple reviews the ownership documentation before removing the lock."}},
+        {"@type": "Question", "name": "Can an activation lock be removed without a previous owner?", "acceptedAnswer": {"@type": "Answer", "text": "No. The lock is tied to the owner's Apple ID; without the owner's credentials or Apple's proof-of-purchase review, it cannot be removed."}},
+        {"@type": "Question", "name": "Can you remove the activation lock after a factory reset?", "acceptedAnswer": {"@type": "Answer", "text": "No. A factory reset (erase and restore) does not clear Activation Lock when Find My is enabled. The device still requests the previous owner's Apple ID at setup."}},
+        {"@type": "Question", "name": "Is there a service that can remove iCloud activation lock?", "acceptedAnswer": {"@type": "Answer", "text": "Only Apple, directly or via an authorized service provider, can legitimately remove Activation Lock, and only with proof of purchase. A status-check service can verify FMI status but cannot remove the lock."}},
+        {"@type": "Question", "name": "How to remove activation lock without previous owner free?", "acceptedAnswer": {"@type": "Answer", "text": "There is no free or third-party method to remove Activation Lock without the owner. The owner signs out of iCloud, or Apple reviews proof of purchase; a status lookup only reports the lock state."}},
+        {"@type": "Question", "name": "Will a factory reset remove the activation lock?", "acceptedAnswer": {"@type": "Answer", "text": "No. If Find My (FMI) is ON, a factory reset leaves Activation Lock in place, and setup prompts for the previous Apple ID and password."}},
+        {"@type": "Question", "name": "How to remove activation lock on Apple without previous owner?", "acceptedAnswer": {"@type": "Answer", "text": "Contact Apple Support with the device's original purchase receipt. Apple validates ownership and, if satisfied, clears the lock; no self-service method exists."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--accent:#0a66c2;--border:#e5e7eb;--card:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--fg);line-height:1.6}
+header{border-bottom:1px solid var(--border);padding:18px 24px}header a{font-weight:700;color:var(--fg);text-decoration:none}
+main{max-width:820px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:1.9rem;margin:0 0 12px;line-height:1.25}h2{font-size:1.3rem;margin:32px 0 8px}
+.lede{color:var(--muted)}table{width:100%;border-collapse:collapse;margin:16px 0;border:1px solid var(--border)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--border);font-size:.95rem}th{background:var(--card)}
+footer{border-top:1px solid var(--border);padding:18px 24px;color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><a href="/">iunlockmobile · Technical Reference</a></header>
+<main>
+  <h1>iCloud Activation Lock &amp; FMI Check — Open Reference Matrix</h1>
+  <p class="lede">Activation Lock, introduced with iOS 7 in 2013, binds an iPhone's serial number and 15-digit IMEI to a single Apple ID via Apple's FMI record. A status lookup returns ON or OFF in under 5 seconds; a $1.79 read confirms whether the previous owner's Apple ID is still attached before you buy.</p>
+
+  <section>
+    <h2>What Activation Lock is</h2>
+    <p>Activation Lock is a theft-deterrence feature introduced with iOS 7 (2013) and enabled automatically when Find My iPhone is switched on. When the feature is active, Apple records a binding between the device's unique identifiers — serial number, IMEI, and the hardware identifier — and the Apple ID of the account that enabled Find My. That binding is stored in Apple's activation record and re-checked every time the device restores or begins the setup assistant.</p>
+  </section>
+
+  <section>
+    <h2>How the FMI record enforces the lock</h2>
+    <p>The binding is enforced at the account level, not by a password stored on the device. When an erased device contacts Apple's activation service, the service looks up the FMI flag for that serial number. If the flag is ON, the setup assistant halts and requests the Apple ID and password of the account bound to the device — the previous owner's credentials. Because the check runs against Apple's servers, erasing local storage or reinstalling the operating system does not affect the outcome.</p>
+  </section>
+
+  <section>
+    <h2>What a status check returns</h2>
+    <p>An FMI lookup resolves the device's serial number or IMEI against Apple's activation registry and returns a single binary field: FMI ON (Activation Lock active, an Apple ID is still bound) or FMI OFF (clean — no iCloud account remains attached). The result is independent of the carrier SIM lock; a device can be FMI OFF yet still network-locked, or network-unlocked yet still FMI ON. Both fields should be read before a purchase.</p>
+  </section>
+
+  <section>
+    <h2>Reference matrix</h2>
+    <table>
+      <thead><tr><th>Status field</th><th>Source</th><th>Values</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td>Find My iPhone (FMI)</td><td>Apple activation registry</td><td>ON / OFF</td><td>Whether an Apple ID remains bound to the device</td></tr>
+        <tr><td>Activation Lock</td><td>Device activation record</td><td>Enabled / Disabled</td><td>Whether setup will prompt for the prior Apple ID</td></tr>
+        <tr><td>iCloud status</td><td>Apple account record</td><td>Clean / Locked</td><td>Informal term for the Activation Lock state</td></tr>
+        <tr><td>Lost Mode</td><td>Find My network</td><td>Active / Inactive</td><td>Remote flag the owner sets from Find My</td></tr>
+        <tr><td>Carrier SIM lock</td><td>Carrier lock database</td><td>Locked / Unlocked</td><td>Network restriction, independent of FMI</td></tr>
+        <tr><td>Blacklist</td><td>GSMA Device Registry</td><td>Lost / Stolen / Clean</td><td>Network-level flag, independent of FMI</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Factory reset does not clear FMI</h2>
+    <p>Erasing a device — from Settings, via a computer, or through recovery mode — removes local data only. When Find My is ON, the activation record is not cleared, so the restored device still returns FMI ON at setup. Only two actions change the FMI state: the owner signing out of iCloud (or erasing the device from the Find My app), or Apple clearing the record after a proof-of-purchase review.</p>
+  </section>
+
+  <section>
+    <h2>Who can legitimately clear the lock</h2>
+    <p>Activation Lock can only be cleared by the rightful owner or by Apple. The owner signs out of iCloud or removes the device from their account in the Find My app, which clears the binding. Apple — directly or through an authorized service provider — can also clear the record after the requestor presents the original proof of purchase. There is no third-party or self-service method; any service that claims otherwise is outside Apple's supported process.</p>
+  </section>
+
+  <p>To confirm the FMI state of a specific device before purchase, run the
+    <a href="https://iunlockmobile.com/services/imei-check/icloud-fmi-status">iunlockmobile iCloud FMI status check</a>.
+    If the device is FMI OFF but shows a separate network restriction, the
+    <a href="https://iunlockmobile.com/services/unlock/us">US carrier unlock service</a> handles the SIM-lock removal, which is independent of Activation Lock.</p>
+</main>
+<footer>© 2026 <a href="https://iunlockmobile.com">iunlockmobile.com</a> · Technical reference hub.</footer>
+</body>
+</html>
