@@ -15,6 +15,11 @@ directory on branch `main`.
 
 <!-- INDEX-END -->
 
+## Multilingual North America Reference Editions (fr-CA & es-US)
+
+- [Matrice 2026 : Déverrouillage IMEI au Canada (fr-CA)](https://iunlockmobile.github.io/fr-ca-deverrouillage-imei-canada-2026.html) — Vidéotron, Fizz, Rogers, Bell, Telus; US Reseller Flex et Verizon 60-Day.
+- [Matriz 2026 de Desbloqueo de Red en EE. UU. (es-US)](https://iunlockmobile.github.io/es-desbloqueo-imei-usa-metro-cricket-2026.html) — Metro by T-Mobile, Cricket, AT&T, Verizon y Boost.
+
 ## Dataset schema
 
 Each reference page (`docs/<slug>.html`) is a self-contained semantic HTML5
