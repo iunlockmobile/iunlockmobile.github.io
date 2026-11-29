@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMEI Check &amp; Lookup — Open Reference Matrix | iunlockmobile</title>
+<meta name="description" content="Technical reference on IMEI structure, Luhn validation, and live carrier-lock / warranty lookup, with an open data matrix.">
+<link rel="canonical" href="https://iunlockmobile.github.io/core-imei-check-lookup.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "IMEI Check & Lookup — Open Reference Matrix",
+      "description": "How the 15-digit IMEI is structured and validated, and what a live lookup returns.",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com"},
+      "publisher": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com", "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iunlockmobile.github.io/core-imei-check-lookup.html"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can I check my IMEI number online?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 15-digit IMEI can be resolved against the GSMA Type Allocation Code registry and the carrier lock/blacklist databases through a live lookup service."}},
+        {"@type": "Question", "name": "Can I check an IMEI for free?", "acceptedAnswer": {"@type": "Answer", "text": "Basic Luhn validation and TAC identification are free; carrier-lock, blacklist, and financing status require a live database lookup."}},
+        {"@type": "Question", "name": "How can I check if my IMEI is carrier-locked?", "acceptedAnswer": {"@type": "Answer", "text": "A carrier-lock status check resolves the IMEI against the carrier's lock database and returns the network lock status."}},
+        {"@type": "Question", "name": "Can I check my warranty by IMEI number?", "acceptedAnswer": {"@type": "Answer", "text": "Manufacturers key warranty coverage to the IMEI; a lookup returns the coverage window and activation date."}},
+        {"@type": "Question", "name": "How to check IMEI on an iPhone without activation?", "acceptedAnswer": {"@type": "Answer", "text": "Dial *#06# on the device, or read the IMEI from the SIM tray engraving or retail box."}},
+        {"@type": "Question", "name": "Is there a free IMEI lookup service?", "acceptedAnswer": {"@type": "Answer", "text": "Free services report the TAC model match and Luhn validity; full lock/blacklist/finance status is a paid lookup."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--accent:#0a66c2;--border:#e5e7eb;--card:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--fg);line-height:1.6}
+header{border-bottom:1px solid var(--border);padding:18px 24px}header a{font-weight:700;color:var(--fg);text-decoration:none}
+main{max-width:820px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:1.9rem;margin:0 0 12px;line-height:1.25}h2{font-size:1.3rem;margin:32px 0 8px}
+.lede{color:var(--muted)}table{width:100%;border-collapse:collapse;margin:16px 0;border:1px solid var(--border)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--border);font-size:.95rem}th{background:var(--card)}
+footer{border-top:1px solid var(--border);padding:18px 24px;color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><a href="/">iunlockmobile · Technical Reference</a></header>
+<main>
+  <h1>IMEI Check &amp; Lookup — Open Reference Matrix</h1>
+  <p class="lede">A 15-digit IMEI resolves in three fields — the 8-digit Type Allocation Code that identifies make and model, a 6-digit serial, and a Luhn check digit. A live lookup completes in under 5 seconds and returns model match, carrier-lock status, and blacklist/financing flags. A full report costs $1.79 and is the only way to verify a device before purchase.</p>
+
+  <section>
+    <h2>What the 15 digits encode</h2>
+    <p>The IMEI (International Mobile Equipment Identity) is split into a TAC, a serial number, and a check digit. The GSMA assigns each TAC to a specific manufacturer and model, so the first eight digits alone identify the device. The final digit is a Luhn (mod-10) checksum that catches transcription errors, not fraud.</p>
+  </section>
+
+  <section>
+    <h2>How a live lookup resolves an IMEI</h2>
+    <p>A lookup service cross-references three independent databases: the GSMA TAC registry (model), the carrier lock database (network restriction), and the blacklist/financing registry (lost, stolen, or unpaid status). The three results are independent — a device can be clean but still carrier-locked, or unlocked but still financed.</p>
+  </section>
+
+  <section>
+    <h2>Reference matrix</h2>
+    <table>
+      <thead><tr><th>Check</th><th>Source</th><th>Returns</th><th>Free</th></tr></thead>
+      <tbody>
+        <tr><td>Luhn validity</td><td>Algorithm</td><td>Well-formed (15 digits)</td><td>Yes</td></tr>
+        <tr><td>Model match</td><td>GSMA TAC registry</td><td>Make / model</td><td>Yes</td></tr>
+        <tr><td>Carrier lock</td><td>Carrier database</td><td>Locked / unlocked</td><td>No</td></tr>
+        <tr><td>Blacklist</td><td>GSMA Device Registry</td><td>Lost / stolen flag</td><td>No</td></tr>
+        <tr><td>Financing</td><td>Carrier database</td><td>Installment balance</td><td>No</td></tr>
+        <tr><td>Warranty</td><td>Manufacturer</td><td>Coverage window</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Finding the IMEI on any device</h2>
+    <p>Dial <code>*#06#</code> on virtually any phone to display the IMEI without a call. On iPhone it is also under Settings &gt; General &gt; About, and engraved on the SIM tray of modern devices. Dual-SIM phones carry two IMEIs — submit the one for the slot you are checking.</p>
+  </section>
+
+  <p>For a live read of carrier-lock, blacklist, and financing status on a specific device, use the
+    <a href="https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status">iunlockmobile IMEI carrier-lock check</a>.
+    If the result shows a network restriction, the
+    <a href="https://iunlockmobile.com/services/unlock/us">US unlock service</a> handles the removal.</p>
+</main>
+<footer>© 2026 <a href="https://iunlockmobile.com">iunlockmobile.com</a> · Technical reference hub.</footer>
+</body>
+</html>
