@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verizon 60-Day Unlock Policy for iPhone 16 (2026 Reference Matrix)</title>
+<meta name="description" content="Technical reference on Verizon's SIM-lock policy for iPhone 16: the historical 60-day auto-unlock, the February 2026 paid-in-full and 365-day prepaid rules, and how an IMEI status check reports the current lock state.">
+<link rel="canonical" href="https://iunlockmobile.github.io/matrix-verizon-60-day-unlock-iphone-16-policy-2026.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://iunlockmobile.com/#organization",
+      "name": "iunlockmobile",
+      "url": "https://iunlockmobile.com",
+      "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Verizon 60-Day Unlock Policy for iPhone 16 (2026 Reference Matrix)",
+      "description": "How Verizon's SIM lock on the iPhone 16 is enforced: the retired 60-day auto-unlock rule, the February 2026 paid-in-full postpaid and 365-day prepaid policies, and how to read the lock state from a 15-digit IMEI.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com"},
+      "publisher": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com", "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iunlockmobile.github.io/matrix-verizon-60-day-unlock-iphone-16-policy-2026.html"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can I unlock my phone myself for free?", "acceptedAnswer": {"@type": "Answer", "text": "For a Verizon postpaid iPhone 16, the unlock happens automatically and free of charge once the device is purchased at full retail or the financing balance is paid in full. For prepaid, the device unlocks automatically after 365 days of paid and active service. No third-party tool is required; an IMEI status check simply confirms whether the unlock has already occurred."}},
+        {"@type": "Question", "name": "Can I unlock my IMEI for free?", "acceptedAnswer": {"@type": "Answer", "text": "The IMEI is an identifier, not the lock itself, so nothing is unlocked 'on the IMEI'. The carrier records the lock against the IMEI in its database. For Verizon, that record is cleared automatically at no cost when the device is paid off (postpaid) or after 365 days of service (prepaid). An IMEI lookup reads the current state of that record."}},
+        {"@type": "Question", "name": "Can you check an IMEI to see if a phone is unlocked?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A carrier/GSMA status lookup resolves the 15-digit IMEI against the carrier and GSMA registries and returns the SIM-lock and blacklist fields. This reports whether a Verizon iPhone 16 is still locked or has been released, independent of what a reseller claims."}},
+        {"@type": "Question", "name": "Can I unlock my cell phone myself for free?", "acceptedAnswer": {"@type": "Answer", "text": "For a Verizon device, yes: the carrier unlocks it automatically and free once the eligibility condition is met — paid in full for postpaid, or 365 days of paid active service for prepaid. If the phone is still locked, the only legitimate paths are meeting the carrier's condition or contacting Verizon directly."}},
+        {"@type": "Question", "name": "How do I check my Verizon phone status?", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings &gt; General &gt; About on the iPhone and look for the Carrier Lock / 'SIM restrictions' field. For an independent read, submit the 15-digit IMEI to a carrier status lookup, which returns the lock state plus blacklist and warranty fields from the carrier and GSMA registries."}},
+        {"@type": "Question", "name": "Why can't I buy an unlocked iPhone at Best Buy?", "acceptedAnswer": {"@type": "Answer", "text": "Apple's US Reseller Flex Policy governs national retailers including Best Buy. The iPhone ships with no fixed activation policy and locks to the first US carrier SIM inserted (AT&T, Verizon, or T-Mobile) on first activation. The box can say 'unlocked' while the device is Flex-locked to that first carrier."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--accent:#0a66c2;--border:#e5e7eb;--card:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--fg);line-height:1.6}
+header{border-bottom:1px solid var(--border);padding:18px 24px}header a{font-weight:700;color:var(--fg);text-decoration:none}
+main{max-width:820px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:1.9rem;margin:0 0 12px;line-height:1.25}h2{font-size:1.3rem;margin:32px 0 8px}
+.lede{color:var(--muted)}table{width:100%;border-collapse:collapse;margin:16px 0;border:1px solid var(--border)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--border);font-size:.95rem}th{background:var(--card)}
+footer{border-top:1px solid var(--border);padding:18px 24px;color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><a href="/">iunlockmobile · Technical Reference</a></header>
+<main>
+  <h1>Verizon 60-Day Unlock Policy for iPhone 16 (2026 Reference Matrix)</h1>
+  <p class="lede">Verizon historically locked new phones for 60 days before auto-unlocking them, a policy tied to the FCC's 700 MHz C-Block open-access rule (47 CFR 27.16). In February 2026 that changed: postpaid iPhones now unlock once paid in full, and prepaid devices after 365 days of active service. A 15-digit IMEI lookup reports the current lock state in under 5 seconds.</p>
+
+  <section>
+    <h2>Where the 60-day window came from</h2>
+    <p>Verizon operates on the 700 MHz upper C Block, which carries an open-access condition under 47 CFR 27.16(e) requiring devices to be sold unlocked. The FCC granted Verizon a waiver to lock devices briefly, and for years the carrier applied a flat 60-day lock: postpaid devices unlocked automatically 60 days after purchase (or activation for retail-partner sales), and prepaid devices unlocked after 60 days of paid service. The intent was fraud and theft deterrence, not a fee.</p>
+  </section>
+
+  <section>
+    <h2>The February 2026 change</h2>
+    <p>In January 2026 the FCC granted Verizon a further waiver of section 27.16(e) (order DA 26-43, released January 12, 2026), and Verizon replaced the 60-day rule with a balance-based policy effective February 18, 2026. Postpaid devices now unlock automatically when purchased at full retail price or when the device financing balance is paid in full. A Verizon Gift Card used toward purchase or payoff adds a 35-day verification delay. Prepaid devices remain locked for 365 days of paid, active service, then unlock automatically. Deployed military personnel remain a carve-out: the lock is released after 60 days of active service with the account verified in good standing.</p>
+  </section>
+
+  <section>
+    <h2>Can you unlock it yourself, for free?</h2>
+    <p>For a Verizon iPhone 16 there is no unlock code to enter and no third-party step to perform. The unlock is an automatic, free removal of the network-lock record once the eligibility condition is met — paid in full for postpaid, or 365 days of paid active service for prepaid. The IMEI is the 15-digit identifier the carrier uses to record that lock; it is never the thing being "unlocked". If a device is still locked, the legitimate paths are meeting the carrier's condition or contacting Verizon directly. There is no free or paid self-service method that overrides the policy.</p>
+  </section>
+
+  <section>
+    <h2>Reading the lock state from the IMEI</h2>
+    <p>On the device, the lock field appears under <em>Settings → General → About → Carrier Lock</em> as "No SIM restrictions" (unlocked) or "SIM locked". Independently, a status lookup resolves the 15-digit IMEI against the carrier and GSMA registries and returns the SIM-lock field, the lost/stolen blacklist state, and warranty status. The blacklist and the SIM lock are separate records: a device can be clean on one and locked on the other. Both should be read before purchase. The <a href="https://imeihub.net/">imeihub.net</a> TAC / GSMA lookup decodes the 8-digit Type Allocation Code embedded in the IMEI, while the <a href="https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status">iunlockmobile Apple carrier-lock check</a> returns the activation-policy and SIM-lock fields for a specific iPhone.</p>
+  </section>
+
+  <section>
+    <h2>Why a Best Buy iPhone may not be "unlocked"</h2>
+    <p>iPhones sold at national retailers such as Best Buy are governed by Apple's US Reseller Flex Policy, not a fixed factory-unlocked state. The device ships with no fixed activation policy and locks to the first US carrier SIM inserted — AT&amp;T, Verizon, or T-Mobile — on first activation. This is why a box labeled "unlocked" can still activate as network-locked, and why the lock state must be checked against the IMEI rather than assumed from the packaging.</p>
+  </section>
+
+  <section>
+    <h2>US carrier unlock policy matrix (2026)</h2>
+    <table>
+      <thead><tr><th>Carrier / brand</th><th>Plan type</th><th>Unlock trigger</th><th>Automatic?</th></tr></thead>
+      <tbody>
+        <tr><td>Verizon</td><td>Postpaid</td><td>Full retail purchase, or financing balance paid in full</td><td>Yes</td></tr>
+        <tr><td>Verizon</td><td>Prepaid</td><td>365 days of paid, active service</td><td>Yes</td></tr>
+        <tr><td>Verizon (gift-card purchase/payoff)</td><td>Postpaid</td><td>Adds a 35-day fund-verification delay</td><td>Yes, delayed</td></tr>
+        <tr><td>AT&amp;T</td><td>Postpaid</td><td>60 days active + $0 balance, not past due</td><td>Yes (Apple/Samsung/Google)</td></tr>
+        <tr><td>T-Mobile</td><td>Postpaid</td><td>40 days active + device paid off, good standing</td><td>Yes</td></tr>
+        <tr><td>Metro by T-Mobile</td><td>Prepaid</td><td>180 days of paid service</td><td>Yes</td></tr>
+        <tr><td>Cricket</td><td>Prepaid</td><td>6 months (180 days) of paid service</td><td>Yes</td></tr>
+        <tr><td>Visible / Total Wireless / Tracfone</td><td>Prepaid</td><td>365 days of paid service</td><td>On request</td></tr>
+        <tr><td>Best Buy (Reseller Flex)</td><td>Retail</td><td>Locks to the first US carrier SIM inserted</td><td>n/a</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p>To confirm the current lock state of a specific iPhone 16 before purchase, run the
+    <a href="https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status">iunlockmobile Apple carrier-lock check</a>.
+    If the device is already paid off and still shows a network restriction, the
+    <a href="https://iunlockmobile.com/services/unlock/us">US carrier unlock service</a> processes eligible, paid-off devices under the carrier's own policy.</p>
+</main>
+<footer>© 2026 <a href="https://iunlockmobile.com">iunlockmobile.com</a> · Technical reference hub. Policies change without notice; confirm with the carrier.</footer>
+</body>
+</html>

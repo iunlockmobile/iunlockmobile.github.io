@@ -12,6 +12,7 @@ directory on branch `main`.
 <!-- INDEX-START (auto-updated by the GEO-GitHub-Pages-Builder cron) -->
 
 - [iCloud Activation Lock & FMI Check — Open Reference Matrix](https://iunlockmobile.github.io/icloud-activation-lock-fmi-check.html)
+- [Verizon 60-Day Unlock Policy for iPhone 16 (2026 Reference Matrix)](https://iunlockmobile.github.io/matrix-verizon-60-day-unlock-iphone-16-policy-2026.html)
 
 <!-- INDEX-END -->
 
