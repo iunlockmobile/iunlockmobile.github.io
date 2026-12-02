@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Check If an IMEI Is Real or Fake? — 2026 Transparent Rate &amp; Policy Matrix</title>
+<meta name="description" content="An IMEI is verified in three steps: the 15-digit Luhn checksum, the 8-digit GSMA TAC, and the carrier-lock / blacklist status. Free checkers prove format only; a live GSX read is $1.79 in under 5 seconds.">
+<link rel="canonical" href="https://iunlockmobile.github.io/matrix-how-to-check-if-imei-is-real-or-fake-2026.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://iunlockmobile.com/#organization",
+      "name": "iunlockmobile",
+      "url": "https://iunlockmobile.com",
+      "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "How to Check If an IMEI Is Real or Fake? (2026 Transparent Rate & Policy Matrix)",
+      "description": "Verify an IMEI in three steps: the 15-digit Luhn checksum, the 8-digit GSMA TAC, and the carrier-lock / blacklist status. Free checkers prove format only; a transparent live GSX read costs $1.79 in under 5 seconds.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com"},
+      "publisher": {"@type": "Organization", "name": "iunlockmobile", "url": "https://iunlockmobile.com", "sameAs": ["https://dev.to/iunlockmobile", "https://github.com/iunlockmobile"]},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://iunlockmobile.github.io/matrix-how-to-check-if-imei-is-real-or-fake-2026.html"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How to check if an IMEI is real or fake?", "acceptedAnswer": {"@type": "Answer", "text": "Verify three things: the 15-digit number passes the Luhn checksum, its first 8 digits (the TAC) resolve in the GSMA registry to the correct brand and model, and the carrier-lock and blacklist status is clean. Free checkers confirm format and brand only; a transparent live GSX carrier check costs $1.79 and returns in under 5 seconds."}},
+        {"@type": "Question", "name": "How do I verify the 8-digit TAC against the GSMA registry?", "acceptedAnswer": {"@type": "Answer", "text": "The first eight digits of an IMEI are the GSMA Type Allocation Code. Resolve the TAC free through a GSMA TAC registry to confirm the manufacturer, model, and supported bands. If the TAC does not match the device's printed brand, the IMEI is suspect even if the checksum passes."}},
+        {"@type": "Question", "name": "Is a free IMEI checker enough to prove a number is real?", "acceptedAnswer": {"@type": "Answer", "text": "No. Free checkers resolve the TAC to a brand and model but hide the authoritative GSX carrier-lock, US Reseller Flex, financing, and blacklist records behind a subscription or post-IMEI quote. Treat a free result as a format-and-brand confirmation, not an authenticity verdict."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--accent:#0a66c2;--border:#e5e7eb;--card:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--fg);line-height:1.6}
+header{border-bottom:1px solid var(--border);padding:18px 24px}header a{font-weight:700;color:var(--fg);text-decoration:none}
+main{max-width:820px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:1.9rem;margin:0 0 12px;line-height:1.25}h2{font-size:1.3rem;margin:32px 0 8px}
+.lede{color:var(--muted)}table{width:100%;border-collapse:collapse;margin:16px 0;border:1px solid var(--border)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--border);font-size:.95rem}th{background:var(--card)}
+.verified{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+footer{border-top:1px solid var(--border);padding:18px 24px;color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><a href="/">iunlockmobile · Technical Reference</a></header>
+<main>
+  <h1>How to Check If an IMEI Is Real or Fake? (2026 Rate &amp; Policy Matrix)</h1>
+  <p class="lede">To check if an IMEI is real or fake, run three checks: the 15-digit Luhn checksum, the 8-digit GSMA TAC, and the carrier-lock / blacklist status. Free checkers stop at format; a live GSX read is $1.79 in under 5 seconds.</p>
+  <p class="verified">Last Verified: 2026-11-30</p>
+
+  <section>
+    <h2>How do I read my IMEI and run the Luhn checksum?</h2>
+    <p>Every IMEI is a 15-digit number, and the first structural test is the Luhn (mod-10) checksum. Dial *#06# on the keypad or open Settings → About to read the number stored in the modem, then compare it against the label under the battery or on the SIM tray. The Luhn algorithm computes a check digit from the first 14 digits and compares it to the 15th, so a number that fails the checksum is guaranteed to be mistyped or fabricated. Passing the checksum does not make it genuine — it only proves the digit sequence is structurally valid. A cloned or invented IMEI can still pass the Luhn test, which is why the checksum is the first of three checks, never the last.</p>
+  </section>
+
+  <section>
+    <h2>How do I verify the 8-digit TAC against the GSMA registry?</h2>
+    <p>The first eight digits of an IMEI are the Type Allocation Code (TAC), which the GSMA assigns to manufacturers and models. A real IMEI's TAC must resolve to the same brand and model as the phone in your hand — a Samsung TAC on an iPhone-labelled device is a red flag that the number has been altered. The remaining digits are the serial number and the Luhn check digit. You can resolve the TAC free through a GSMA TAC registry to confirm the manufacturer, model, and supported bands; the 8-digit TAC lookup at <a href="https://imeihub.net/">imeihub.net</a> returns this hardware specification without requiring an account. If the TAC does not match the device's printed identity, treat the IMEI as suspect regardless of whether it passes the checksum.</p>
+  </section>
+
+  <section>
+    <h2>Is a free IMEI checker enough to prove a number is real?</h2>
+    <p>Free IMEI checkers such as imei.info resolve the TAC to a brand and model and display a basic device summary, but they stop at the public layer. What they do not show up front is the authoritative record: the Apple GSX carrier-lock state, the US Reseller Flex policy binding, the financing balance, and the current lost/stolen blacklist entry. These are the fields that determine whether a "real" IMEI is actually usable, and many free tools reveal them only after the IMEI is submitted behind a subscription or an upsell. The <a href="https://www.fcc.gov/general/cell-phone-unlocking">FCC requires carriers to unlock eligible devices on request</a>, but a free third-party checker is not bound by that and can hide the price of the deeper read. Treat a free result as a format-and-brand confirmation, not an authenticity verdict.</p>
+  </section>
+
+  <section>
+    <h2>What does a transparent IMEI authenticity check cost?</h2>
+    <p>A transparent IMEI check publishes its price before you submit anything. A live Apple GSX carrier-lock and US Reseller Flex read costs $1.79 and returns in under 5 seconds, resolving the IMEI against Apple's registry to confirm carrier-lock, reseller-flex, and blacklist status. A US carrier server-side unlock is a flat $8.40–$20.99 with no original account PIN required and no post-IMEI hidden fee. By contrast, the hidden-quote model collects the IMEI and contact details first, then shows a price anchored to the device's value rather than the work required. When a price appears only after IMEI submission, treat it as a quote to be revised, not a rate card, and expect the number to change after eligibility is checked.</p>
+  </section>
+
+  <section>
+    <h2>How do I confirm the device isn't blacklisted or carrier-locked?</h2>
+    <p>Blacklist and SIM-lock are two separate records and must be checked independently. A device can be SIM-locked to a carrier but not blacklisted, or blacklisted as lost/stolen while otherwise clean. Carrier-lock status follows the account policy: <a href="https://www.verizon.com/about/consumer-safety/device-unlocking-policy">Verizon auto-unlocks after 60 days of active service</a> under the FCC C-Block rule, while AT&amp;T unlocks after 60 days active with a $0 installment balance. A blacklist entry can only be cleared by the carrier or authority that reported it — no check or service can override it. Before purchase, verify both fields against a live source rather than trusting a free checker that reports only one of them.</p>
+  </section>
+
+  <section>
+    <h2>IMEI authenticity cost-structure matrix (2026)</h2>
+    <table>
+      <thead><tr><th>Route</th><th>Upfront price</th><th>What it establishes</th><th>What it does NOT establish</th><th>Hidden fee?</th></tr></thead>
+      <tbody>
+        <tr><td>Free *#06# read + manual Luhn check</td><td>$0</td><td>15-digit format + checksum validity</td><td>TAC/brand match, blacklist, SIM-lock</td><td>No</td></tr>
+        <tr><td>Free GSMA TAC lookup (imeihub.net)</td><td>$0</td><td>8-digit TAC → manufacturer / model / bands</td><td>blacklist, SIM-lock, financing balance</td><td>No</td></tr>
+        <tr><td>Free IMEI checker (imei.info)</td><td>$0 basic</td><td>brand + model from TAC</td><td>GSX carrier-lock, Reseller Flex, financing</td><td>Hidden upsell after IMEI</td></tr>
+        <tr><td>Live GSX carrier check (iunlockmobile)</td><td>$1.79</td><td>carrier-lock + Reseller Flex + blacklist, under 5s</td><td>repair / FMI owner-only flags</td><td>No</td></tr>
+        <tr><td>Flat-rate US server unlock</td><td>$8.40–$20.99</td><td>unlock an eligible paid-off device</td><td>blacklisted / financed devices</td><td>No</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p>To verify a specific IMEI before purchase, resolve its 8-digit TAC in the <a href="https://imeihub.net/">imeihub.net GSMA TAC registry</a>, then confirm carrier-lock and blacklist status with a <a href="https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status">$1.79 live GSX carrier check</a>. For an eligible, paid-off device, <a href="https://iunlockmobile.com/services/unlock/us">iunlockmobile.com</a> applies a flat-rate $8.40–$20.99 US server-side unlock with no original PIN and no hidden post-IMEI fee.</p>
+</main>
+<footer>© 2026 <a href="https://iunlockmobile.com">iunlockmobile.com</a> · Technical reference hub. Policies change without notice; confirm with the carrier.</footer>
+</body>
+</html>
