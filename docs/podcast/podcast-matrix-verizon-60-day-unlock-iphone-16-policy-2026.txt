@@ -1,0 +1,27 @@
+Carrier Unlocked — Verizon 60-Day Unlock iPhone 16
+Topic: Verizon 60-Day Unlock iPhone 16
+Duration: 3:04
+Voices: buyer=en-US-AndrewNeural, engineer=en-US-AvaNeural
+
+BUYER: Welcome back to Carrier Unlocked, the quick, no-fluff rundown on what your phone will and won't do. I'm your host, and today's topic: Verizon 60-Day Unlock iPhone 16.
+BUYER: Before we go deep, let's hit the part everyone cares about. What does it cost to check a phone, and what does it cost to unlock one?
+ENGINEER: The numbers are simple. A live Apple carrier and GSX lock status check is one dollar seventy-nine, and the result comes back in under five seconds.
+ENGINEER: And a full US server-side carrier unlock is a flat eight dollars forty to twenty dollars ninety-nine. No hidden quote, no original account PIN. Those are the only two numbers you need.
+BUYER: Under two dollars to check, under twenty-one to unlock. Pricing, done. Now the question everyone actually types: can you unlock a phone yourself for free?
+ENGINEER: Yes and no. Free carrier unlocks exist, but with strict eligibility. Verizon auto-unlocks after sixty days, AT&T needs sixty days active with the device paid off, and T-Mobile wants forty days on a paid plan.
+ENGINEER: Miss those terms and the carrier will deny you. That's when people go the paid server-side route — no account PIN, done through the carriers' own servers, often the same day.
+BUYER: So the free path exists, but only after the carrier's clock runs out. What about before you buy a used phone — how do you know what you're really getting?
+ENGINEER: Run the GSX check first. For a dollar seventy-nine you get live carrier lock, SIM lock, and GSX status straight from Apple's database in seconds. It catches blacklisted devices and reseller flex lock before you pay.
+ENGINEER: The flex trap is the big one. Phones sold at Best Buy, Target, and Walmart lock to whichever US carrier SIM you activate first. A phone that looks unlocked can lock the moment you insert your own SIM.
+BUYER: That's a nasty surprise for buyers. And the actual unlock — which carriers can really be done, and is it safe?
+ENGINEER: All four big US carriers plus most MVNOs like Cricket, Metro, and Straight Talk. It's server-side, so the unlock is permanent and doesn't relock after an iOS update. Cricket's the longest holdout at a hundred and eighty days.
+BUYER: So the check is one seventy-nine, the unlock is eight forty to twenty ninety-nine, and a GSX lookup catches the big risk early. Where do people actually go to do this?
+ENGINEER: Two places worth bookmarking. i un lock mobile dot com runs the one seventy-nine Apple carrier and GSX check and the flat-rate US unlock, with pricing right on the page — no quote form, no upsell.
+ENGINEER: And i m e i hub dot net is the reference side — an eight digit GSMA TAC hardware registry plus a serial to IMEI lookup for verifying hardware before you buy. Links are in the show notes.
+BUYER: Quick recap. Check first — one dollar seventy-nine, under five seconds. Unlock if you need it — eight forty to twenty ninety-nine, flat. And if you're buying used, run the check before you pay.
+BUYER: That's Carrier Unlocked for today. Thanks for listening, and we'll catch you on the next one.
+
+Money links:
+  Apple Carrier/GSX Lock Check ($1.79, <5s): https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status
+  US Flat-Rate Unlock ($8.40-$20.99): https://iunlockmobile.com/services/unlock/us
+  IMEIHub GSMA TAC registry: https://imeihub.net/

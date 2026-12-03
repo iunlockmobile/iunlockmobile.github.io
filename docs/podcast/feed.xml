@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://iunlockmobile.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <title>Carrier Unlocked — Phone Unlock &amp; GSX Reference</title>
+    <link>https://iunlockmobile.github.io/podcast/</link>
+    <description>Two-voice phone unlock &amp; GSX reference: what a carrier check and US unlock really cost, and how to verify before you buy.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 17:45:34 +0000</lastBuildDate>
+    <itunes:author>iUnlockMobile</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <podcast:locked>no</podcast:locked>
+    <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Verizon 60-Day Unlock iPhone 16</title>
+      <guid isPermaLink="false">ep-podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026</guid>
+      <pubDate>Thu, 03 Dec 2026 17:45:34 +0000</pubDate>
+      <link>https://iunlockmobile.github.io/podcast/podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026.mp3</link>
+      <description>Two-voice rundown on Verizon 60-Day Unlock iPhone 16. Pricing in the first minute: $1.79 Apple Carrier/GSX check (under 5s) and $8.40-$20.99 flat-rate US unlock. Full transcript in the show notes.</description>
+      <itunes:summary>Two-voice rundown on Verizon 60-Day Unlock iPhone 16. Pricing in the first minute: $1.79 Apple Carrier/GSX check (under 5s) and $8.40-$20.99 flat-rate US unlock. Full transcript in the show notes.</itunes:summary>
+      <itunes:duration>00:03:04</itunes:duration>
+      <itunes:author>iUnlockMobile</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://iunlockmobile.github.io/podcast/podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026.mp3" length="1475757" type="audio/mpeg"/>
+      <content:encoded><![CDATA[<h3>Episode summary — Verizon 60-Day Unlock iPhone 16</h3>
+<p>Two-voice rundown on Verizon 60-Day Unlock iPhone 16. Pricing in the first minute: $1.79 Apple Carrier/GSX check (under 5s) and $8.40-$20.99 flat-rate US unlock. Full transcript in the show notes.</p>
+<table>
+<thead><tr><th>Service</th><th>What you get</th><th>Price</th><th>Speed</th></tr></thead>
+<tbody>
+<tr><td><a href="https://iunlockmobile.com/services/imei-check/apple-carrier-lock-status">Apple Carrier / GSX Lock Check</a></td><td>Live carrier lock, SIM lock &amp; GSX activation status</td><td>$1.79</td><td>under 5 seconds</td></tr>
+<tr><td><a href="https://iunlockmobile.com/services/unlock/us">US Server-Side Carrier Unlock</a></td><td>AT&amp;T, Verizon, T-Mobile &amp; MVNOs — no account PIN</td><td>$8.40&ndash;$20.99 flat-rate</td><td>same-day</td></tr>
+<tr><td><a href="https://imeihub.net/">IMEIHub GSMA TAC Registry</a></td><td>8-digit TAC lookup, serial-to-IMEI, B2B API</td><td>reference</td><td>instant</td></tr>
+</tbody>
+</table>
+<p>Full transcript: <a href="https://iunlockmobile.github.io/podcast/podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026.srt">SRT</a> &middot; <a href="https://iunlockmobile.github.io/podcast/podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026.mp3">MP3</a>.</p>]]></content:encoded>
+      <podcast:transcript url="https://iunlockmobile.github.io/podcast/podcast-matrix-verizon-60-day-unlock-iphone-16-policy-2026.srt" type="application/srt" language="en" rel="captions"/>
+    </item>
+  </channel>
+</rss>
